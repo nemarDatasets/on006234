@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "dataset_id": "on006234",
-  "source": "openneuro",
-  "source_id": "ds006234",
+  "pipeline_stage": "validated",
   "title": "Auditory naming",
+  "license": "CC0",
+  "dataset_type": "raw",
   "authors": {
     "Ryuzaburo Kochi": {},
     "Aya Kanno": {},
@@ -15,26 +15,66 @@
     "Aimee F. Luat": {},
     "Eishi Asano": {}
   },
-  "license": "CC0",
-  "dataset_type": "raw",
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds006234.v1.0.1",
       "identifier_type": "DOI",
-      "relation_type": "IsIdenticalTo"
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/on006234",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/on006234",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
     }
-  ],
-  "pipeline_stage": "seeded",
-  "bids_version": "1.7.0",
-  "recording_modality": [
-    "ieeg"
-  ],
-  "datatypes": [
-    "ieeg"
   ],
   "funding_references": [
     {
       "funder_name": "N/A"
     }
-  ]
+  ],
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "resource_type_specific": "iEEG Dataset",
+  "sizes": [
+    "43.92 GB (379 files)"
+  ],
+  "formats": [
+    ".edf",
+    ".json",
+    ".jsonl",
+    ".md",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "This dataset contains intracranial EEG recordings from 119 individuals performing an auditory naming task. Electrode coordinates are provided in MNI-305 space, and EDF files are annotated with event codes for stimulus onset, stimulus offset, and response onset. The data were used to investigate early facilitative and late compensatory neural interactions underlying naming.",
+  "methods_description": "Intracranial EEG was recorded during an auditory naming task. Events are marked in each EDF file as stimulus onset (401), stimulus offset (402), and response onset (501). Electrode locations are reported in MNI-305 space.",
+  "keywords": [
+    {
+      "term": "intracranial EEG"
+    },
+    {
+      "term": "auditory naming"
+    },
+    {
+      "term": "language"
+    },
+    {
+      "term": "Electrocorticography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
+    },
+    {
+      "term": "Epilepsy",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
+    }
+  ],
+  "source_hash": "912720f86d41351eed6d78723838943f1ff2f9c396b4c0adba7206340be63dbe"
 }
