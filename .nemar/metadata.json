@@ -2,6 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Auditory naming",
+  "description": "This dataset contains intracranial EEG (iEEG) recordings from 119 individuals performing an auditory naming task. Electrode coordinates are provided in MNI-305 space, and EDF files are annotated with event codes for stimulus onset, stimulus offset, and response onset. The data were used to study early facilitative and late compensatory neural interactions underlying naming.",
+  "methods_description": "Intracranial EEG was recorded during an auditory naming task. Events are marked in each EDF file as stimulus onset (401), stimulus offset (402), and response onset (501). Electrode locations are reported in MNI-305 space.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -15,6 +17,23 @@
     "Aimee F. Luat": {},
     "Eishi Asano": {}
   },
+  "keywords": [
+    {
+      "term": "intracranial EEG"
+    },
+    {
+      "term": "auditory naming"
+    },
+    {
+      "term": "language"
+    },
+    {
+      "term": "electrocorticography"
+    },
+    {
+      "term": "epilepsy"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds006234.v1.0.1",
@@ -38,10 +57,10 @@
     }
   ],
   "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
   "modalities": [
     "ieeg"
   ],
-  "resource_type_specific": "iEEG Dataset",
   "sizes": [
     "43.92 GB (379 files)"
   ],
@@ -53,28 +72,5 @@
     ".tsv",
     ".yml"
   ],
-  "description": "This dataset contains intracranial EEG recordings from 119 individuals performing an auditory naming task. Electrode coordinates are provided in MNI-305 space, and EDF files are annotated with event codes for stimulus onset, stimulus offset, and response onset. The data were used to investigate early facilitative and late compensatory neural interactions underlying naming.",
-  "methods_description": "Intracranial EEG was recorded during an auditory naming task. Events are marked in each EDF file as stimulus onset (401), stimulus offset (402), and response onset (501). Electrode locations are reported in MNI-305 space.",
-  "keywords": [
-    {
-      "term": "intracranial EEG"
-    },
-    {
-      "term": "auditory naming"
-    },
-    {
-      "term": "language"
-    },
-    {
-      "term": "Electrocorticography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
-    },
-    {
-      "term": "Epilepsy",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
-    }
-  ],
-  "source_hash": "912720f86d41351eed6d78723838943f1ff2f9c396b4c0adba7206340be63dbe"
+  "source_hash": "decc641c58a5d18db5a8ebf89d7266696d4cb4ea0d8fa2f6af5f621c68b8ad74"
 }
